@@ -2,14 +2,17 @@
 
 Независимый плеер SoundCloud для Windows 11 x64. Слушайте любимые треки и плейлисты, настраивайте бас и выбирайте оформление под себя.
 
-[![Скачать для Windows x64](https://img.shields.io/badge/Windows_x64-Скачать_ZIP-B31639?style=for-the-badge)](https://github.com/qwerty123456ss/s83su-updates/releases/latest/download/s83su-Windows-x64.zip)
-[История версий](https://github.com/qwerty123456ss/s83su-updates/releases)
+[![Скачать установщик для Windows](https://img.shields.io/badge/Windows_x64-Installer.exe-B31639?style=for-the-badge)](https://github.com/qwerty123456ss/s83su-updates/releases/latest/download/installer.exe)
 
-## Как запустить
+[Скачать ZIP](https://github.com/qwerty123456ss/s83su-updates/releases/latest/download/s83su-Windows-x64.zip) · [Telegram проекта](https://t.me/imxmories) · [История версий](https://github.com/qwerty123456ss/s83su-updates/releases)
 
-1. [Скачайте архив с плеером](https://github.com/qwerty123456ss/s83su-updates/releases/latest/download/s83su-Windows-x64.zip). Аккаунт GitHub не нужен.
-2. Распакуйте архив целиком. Оставьте файлы DLL рядом с **s83su.exe**.
-3. Откройте **s83su.exe**. Для доступа к своим лайкам и плейлистам войдите в SoundCloud.
+## Как установить
+
+1. [Скачайте installer.exe](https://github.com/qwerty123456ss/s83su-updates/releases/latest/download/installer.exe) и запустите его. Аккаунт GitHub не нужен.
+2. Установщик создаст ярлык **@s83su Player** на рабочем столе и откроет плеер.
+3. Войдите в SoundCloud, чтобы слушать свои лайки и плейлисты.
+
+Установщик без подписи издателя Windows. Контрольная сумма доступна в описании релиза. Если скачали ZIP, распакуйте архив целиком и запустите **s83su.exe**.
 
 Для работы нужен интернет и [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Для следующих версий нажмите **Обновить** внутри приложения.
 
